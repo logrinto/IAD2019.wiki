@@ -15,6 +15,24 @@
 * Dominique
 * ~~Dhondup~~
 
+* Dan Büschlen
+* Nina Diem
+* Sam Diener
+* Samira Duddek
+* Stefanos Gjotas
+* Patrick Hoffmann
+* Chantal Hugentobler
+* Joshua Kehrer
+* Desirée Lanz
+* Sina Obitsch
+* Dhondup Roder
+* Selina Strickler
+* Flavia Tschumi
+* Cheyenne Wäny
+* Dominique Willi
+
+
+
 ```sh
 mkdir dan
 mkdir nina
