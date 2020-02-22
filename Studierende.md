@@ -1,6 +1,54 @@
 
+* Dan
+* Nina
+* Sam
+* Samira
+* Stefanos
+* Patrick
+* Chantal
+* Joshua
+* Desirée
+* Sina
+* Selina
+* Flavia
+* Cheyenne
+* Dominique
+* ~~Dhondup~~
 
+```sh
+mkdir dan
+mkdir nina
+mkdir sam
+mkdir samira
+mkdir stefanos
+mkdir patrick
+mkdir chantal
+mkdir joshua
+mkdir desiree
+mkdir sina
+mkdir dhondup
+mkdir selina
+mkdir flavia
+mkdir cheyenne
+mkdir dominique
 
+touch ./dan/.gitkeep
+touch ./nina/.gitkeep
+touch ./sam/.gitkeep
+touch ./samira/.gitkeep
+touch ./stefanos/.gitkeep
+touch ./patrick/.gitkeep
+touch ./chantal/.gitkeep
+touch ./joshua/.gitkeep
+touch ./desiree/.gitkeep
+touch ./sina/.gitkeep
+touch ./dhondup/.gitkeep
+touch ./selina/.gitkeep
+touch ./flavia/.gitkeep
+touch ./cheyenne/.gitkeep
+touch ./dominique/.gitkeep
+
+```
 
 ## JSON
 [Handlebars Templates](http://tryhandlebarsjs.com/)
