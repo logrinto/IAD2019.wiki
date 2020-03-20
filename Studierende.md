@@ -13,7 +13,6 @@
 * Flavia
 * Cheyenne
 * Dominique
-* ~~Dhondup~~
 
 
 ## Fullname
@@ -27,7 +26,6 @@
 * Joshua Kehrer
 * Desirée Lanz
 * Sina Obitsch
-* Dhondup Roder
 * Selina Strickler
 * Flavia Tschumi
 * Cheyenne Wäny
@@ -46,7 +44,6 @@ mkdir chantal
 mkdir joshua
 mkdir desiree
 mkdir sina
-mkdir dhondup
 mkdir selina
 mkdir flavia
 mkdir cheyenne
@@ -62,7 +59,6 @@ touch ./chantal/.gitkeep
 touch ./joshua/.gitkeep
 touch ./desiree/.gitkeep
 touch ./sina/.gitkeep
-touch ./dhondup/.gitkeep
 touch ./selina/.gitkeep
 touch ./flavia/.gitkeep
 touch ./cheyenne/.gitkeep
@@ -129,11 +125,6 @@ touch ./dominique/.gitkeep
     "short": "sina",
     "name": "Sina",
     "fullname": "Sina Obitsch"
-  },
-  {
-    "short": "dhondup",
-    "name": "Dhondup",
-    "fullname": "Dhondup Roder"
   },
   {
     "short": "selina",
