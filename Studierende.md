@@ -8,7 +8,6 @@
 * Chantal
 * Joshua
 * Desirée
-* Sina
 * Selina
 * Flavia
 * Cheyenne
@@ -25,7 +24,6 @@
 * Chantal Hugentobler
 * Joshua Kehrer
 * Desirée Lanz
-* Sina Obitsch
 * Selina Strickler
 * Flavia Tschumi
 * Cheyenne Wäny
