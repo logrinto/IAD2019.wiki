@@ -41,7 +41,6 @@ mkdir patrick
 mkdir chantal
 mkdir joshua
 mkdir desiree
-mkdir sina
 mkdir selina
 mkdir flavia
 mkdir cheyenne
@@ -56,7 +55,6 @@ touch ./patrick/.gitkeep
 touch ./chantal/.gitkeep
 touch ./joshua/.gitkeep
 touch ./desiree/.gitkeep
-touch ./sina/.gitkeep
 touch ./selina/.gitkeep
 touch ./flavia/.gitkeep
 touch ./cheyenne/.gitkeep
@@ -118,11 +116,6 @@ touch ./dominique/.gitkeep
     "short": "desiree",
     "name": "Desirée",
     "fullname": "Desirée Lanz"
-  },
-  {
-    "short": "sina",
-    "name": "Sina",
-    "fullname": "Sina Obitsch"
   },
   {
     "short": "selina",
